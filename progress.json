@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:51:01.434Z",
+  "generated_at": "2026-12-20T04:59:13.519Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -72,6 +72,19 @@
       "path": "math/0076-rse-r-2-and-the-f-statistic-for-overall-significance",
       "first_solved_at": "2026-12-20T04:51:01.116Z",
       "last_pushed_at": "2026-12-20T04:51:01.116Z"
+    },
+    "problem:1361": {
+      "kind": "problem",
+      "id": "1361",
+      "title": "RSE, R-Squared and the F-Statistic",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1361",
+      "path": "problems/1361-rse-r-squared-and-the-f-statistic",
+      "first_solved_at": "2026-12-20T04:59:13.471Z",
+      "last_pushed_at": "2026-12-20T04:59:13.471Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
