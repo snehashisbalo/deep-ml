@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:59:13.519Z",
+  "generated_at": "2026-12-21T04:10:20.102Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -85,6 +85,17 @@
       "last_pushed_at": "2026-12-20T04:59:13.471Z",
       "language": "python",
       "lines": 21
+    },
+    "math:77": {
+      "kind": "math",
+      "id": "77",
+      "title": "Confidence Intervals vs Prediction Intervals",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/77",
+      "path": "math/0077-confidence-intervals-vs-prediction-intervals",
+      "first_solved_at": "2026-12-21T04:10:19.992Z",
+      "last_pushed_at": "2026-12-21T04:10:19.992Z"
     }
   }
 }
