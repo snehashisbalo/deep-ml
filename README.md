@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**9** solved · 4 problems · 0 labs · 5 math · 0 intuition
+**10** solved · 4 problems · 0 labs · 5 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -26,6 +26,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-19 | [solution](math/0034-least-squares-and-the-normal-equations) |
 | [Qualitative Predictors, Dummy Coding and Interactions](https://www.deep-ml.com/math-problems/105) | medium | 2026-12-22 | [solution](math/0105-qualitative-predictors-dummy-coding-and-interactions) |
 | [RSE, $R^2$, and the F-Statistic for Overall Significance](https://www.deep-ml.com/math-problems/76) | medium | 2026-12-20 | [solution](math/0076-rse-r-2-and-the-f-statistic-for-overall-significance) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-22 | [solution](intuition/too-small-to-store-too-small-to-store) |
 
 ---
 

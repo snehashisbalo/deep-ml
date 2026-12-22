@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:24:55.000Z",
+  "generated_at": "2026-12-22T05:06:45.323Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -107,6 +107,19 @@
       "path": "math/0105-qualitative-predictors-dummy-coding-and-interactions",
       "first_solved_at": "2026-12-22T02:24:53.973Z",
       "last_pushed_at": "2026-12-22T02:24:53.973Z"
+    },
+    "intuition:too-small-to-store": {
+      "kind": "intuition",
+      "id": "too-small-to-store",
+      "title": "Too small to store",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/too-small-to-store",
+      "path": "intuition/too-small-to-store-too-small-to-store",
+      "first_solved_at": "2026-12-22T05:06:44.405Z",
+      "last_pushed_at": "2026-12-22T05:06:44.405Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
