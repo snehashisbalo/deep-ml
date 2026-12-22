@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:14:36.787Z",
+  "generated_at": "2026-12-22T12:45:56.144Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -236,6 +236,19 @@
       "path": "math/0030-ml-workflow-basics",
       "first_solved_at": "2026-12-22T12:14:36.835Z",
       "last_pushed_at": "2026-12-22T12:14:36.835Z"
+    },
+    "problem:1220": {
+      "kind": "problem",
+      "id": "1220",
+      "title": "Create and Inspect a Tensor",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1220",
+      "path": "problems/1220-create-and-inspect-a-tensor",
+      "first_solved_at": "2026-12-22T12:45:55.963Z",
+      "last_pushed_at": "2026-12-22T12:45:55.963Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
