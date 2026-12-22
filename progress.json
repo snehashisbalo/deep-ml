@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:57:32.814Z",
+  "generated_at": "2026-12-22T15:03:02.937Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -327,6 +327,19 @@
       "last_pushed_at": "2026-12-22T14:57:32.195Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:1201": {
+      "kind": "problem",
+      "id": "1201",
+      "title": "Your First CUDA Kernel: Thread Index",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1201",
+      "path": "problems/1201-your-first-cuda-kernel-thread-index",
+      "first_solved_at": "2026-12-22T15:03:01.368Z",
+      "last_pushed_at": "2026-12-22T15:03:01.368Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**27** solved · 14 problems · 0 labs · 12 math · 1 intuition
+**28** solved · 15 problems · 0 labs · 12 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2026-12-13 | [solution](problems/0014-linear-regression-using-normal-equation) |
 | [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/1221) | easy | 2026-12-22 | [solution](problems/1221-reshape-and-transpose-a-tensor) |
 | [Single Linear Neuron Forward](https://www.deep-ml.com/problems/1224) | easy | 2026-12-22 | [solution](problems/1224-single-linear-neuron-forward) |
+| [Your First CUDA Kernel: Thread Index](https://www.deep-ml.com/problems/1201) | easy | 2026-12-22 | [solution](problems/1201-your-first-cuda-kernel-thread-index) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-22 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
 | [Masked Log-Probability for Sequence Tokens](https://www.deep-ml.com/problems/1067) | medium | 2026-12-22 | [solution](problems/1067-masked-log-probability-for-sequence-tokens) |
 | [RSE, R-Squared and the F-Statistic](https://www.deep-ml.com/problems/1361) | medium | 2026-12-20 | [solution](problems/1361-rse-r-squared-and-the-f-statistic) |
