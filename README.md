@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**25** solved · 12 problems · 0 labs · 12 math · 1 intuition
+**26** solved · 13 problems · 0 labs · 12 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -22,6 +22,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-22 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
 | [Masked Log-Probability for Sequence Tokens](https://www.deep-ml.com/problems/1067) | medium | 2026-12-22 | [solution](problems/1067-masked-log-probability-for-sequence-tokens) |
 | [RSE, R-Squared and the F-Statistic](https://www.deep-ml.com/problems/1361) | medium | 2026-12-20 | [solution](problems/1361-rse-r-squared-and-the-f-statistic) |
+| [Two-Layer MLP Forward Pass](https://www.deep-ml.com/problems/1225) | medium | 2026-12-22 | [solution](problems/1225-two-layer-mlp-forward-pass) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-20 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Train Logistic Regression with Gradient Descent](https://www.deep-ml.com/problems/106) | hard | 2026-12-22 | [solution](problems/0106-train-logistic-regression-with-gradient-descent) |
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:20:26.560Z",
+  "generated_at": "2026-12-22T14:41:35.933Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -301,6 +301,19 @@
       "last_pushed_at": "2026-12-22T14:20:26.159Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:1225": {
+      "kind": "problem",
+      "id": "1225",
+      "title": "Two-Layer MLP Forward Pass",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1225",
+      "path": "problems/1225-two-layer-mlp-forward-pass",
+      "first_solved_at": "2026-12-22T14:41:35.511Z",
+      "last_pushed_at": "2026-12-22T14:41:35.511Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
