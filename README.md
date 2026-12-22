@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**16** solved · 7 problems · 0 labs · 8 math · 1 intuition
+**17** solved · 7 problems · 0 labs · 9 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -30,6 +30,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Confidence Intervals vs Prediction Intervals](https://www.deep-ml.com/math-problems/77) | medium | 2026-12-21 | [solution](math/0077-confidence-intervals-vs-prediction-intervals) |
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-19 | [solution](math/0034-least-squares-and-the-normal-equations) |
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-12-22 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
+| [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-22 | [solution](math/0002-multivariate-calculus) |
 | [Qualitative Predictors, Dummy Coding and Interactions](https://www.deep-ml.com/math-problems/105) | medium | 2026-12-22 | [solution](math/0105-qualitative-predictors-dummy-coding-and-interactions) |
 | [RSE, $R^2$, and the F-Statistic for Overall Significance](https://www.deep-ml.com/math-problems/76) | medium | 2026-12-20 | [solution](math/0076-rse-r-2-and-the-f-statistic-for-overall-significance) |
 
