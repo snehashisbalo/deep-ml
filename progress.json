@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:58:39.057Z",
+  "generated_at": "2026-12-22T12:14:36.787Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -225,6 +225,17 @@
       "path": "math/0090-odds-log-odds-and-reading-logistic-coefficients",
       "first_solved_at": "2026-12-22T11:58:39.155Z",
       "last_pushed_at": "2026-12-22T11:58:39.155Z"
+    },
+    "math:30": {
+      "kind": "math",
+      "id": "30",
+      "title": "ML Workflow Basics",
+      "difficulty": "easy",
+      "category": "Supervised learning setup",
+      "url": "https://www.deep-ml.com/math-problems/30",
+      "path": "math/0030-ml-workflow-basics",
+      "first_solved_at": "2026-12-22T12:14:36.835Z",
+      "last_pushed_at": "2026-12-22T12:14:36.835Z"
     }
   }
 }
