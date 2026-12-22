@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 4 problems · 0 labs · 5 math · 1 intuition
+**11** solved · 5 problems · 0 labs · 5 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Calculate Covariance Matrix](https://www.deep-ml.com/problems/10) | easy | 2026-12-19 | [solution](problems/0010-calculate-covariance-matrix) |
 | [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2026-12-13 | [solution](problems/0014-linear-regression-using-normal-equation) |
+| [Masked Log-Probability for Sequence Tokens](https://www.deep-ml.com/problems/1067) | medium | 2026-12-22 | [solution](problems/1067-masked-log-probability-for-sequence-tokens) |
 | [RSE, R-Squared and the F-Statistic](https://www.deep-ml.com/problems/1361) | medium | 2026-12-20 | [solution](problems/1361-rse-r-squared-and-the-f-statistic) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-20 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
 
