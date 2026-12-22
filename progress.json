@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:10:20.102Z",
+  "generated_at": "2026-12-22T02:24:55.000Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -96,6 +96,17 @@
       "path": "math/0077-confidence-intervals-vs-prediction-intervals",
       "first_solved_at": "2026-12-21T04:10:19.992Z",
       "last_pushed_at": "2026-12-21T04:10:19.992Z"
+    },
+    "math:105": {
+      "kind": "math",
+      "id": "105",
+      "title": "Qualitative Predictors, Dummy Coding and Interactions",
+      "difficulty": "medium",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/105",
+      "path": "math/0105-qualitative-predictors-dummy-coding-and-interactions",
+      "first_solved_at": "2026-12-22T02:24:53.973Z",
+      "last_pushed_at": "2026-12-22T02:24:53.973Z"
     }
   }
 }
