@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**12** solved · 5 problems · 0 labs · 6 math · 1 intuition
+**13** solved · 6 problems · 0 labs · 6 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Binary Classification with Logistic Regression](https://www.deep-ml.com/problems/104) | easy | 2026-12-22 | [solution](problems/0104-binary-classification-with-logistic-regression) |
 | [Calculate Covariance Matrix](https://www.deep-ml.com/problems/10) | easy | 2026-12-19 | [solution](problems/0010-calculate-covariance-matrix) |
 | [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2026-12-13 | [solution](problems/0014-linear-regression-using-normal-equation) |
 | [Masked Log-Probability for Sequence Tokens](https://www.deep-ml.com/problems/1067) | medium | 2026-12-22 | [solution](problems/1067-masked-log-probability-for-sequence-tokens) |
