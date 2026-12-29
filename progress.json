@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:04:06.582Z",
+  "generated_at": "2026-12-29T06:42:22.239Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -353,6 +353,19 @@
       "last_pushed_at": "2026-12-27T06:04:06.808Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:119": {
+      "kind": "problem",
+      "id": "119",
+      "title": "Solve System of Linear Equations Using Cramer's Rule",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/119",
+      "path": "problems/0119-solve-system-of-linear-equations-using-cramer-s-rule",
+      "first_solved_at": "2026-12-29T06:42:22.508Z",
+      "last_pushed_at": "2026-12-29T06:42:22.508Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
