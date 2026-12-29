@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**30** solved · 17 problems · 0 labs · 12 math · 1 intuition
+**31** solved · 17 problems · 0 labs · 13 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -39,6 +39,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-22 | [solution](math/0005-gradient-descent-updates) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-22 | [solution](math/0030-ml-workflow-basics) |
 | [Odds, Log-Odds, and Reading Logistic Coefficients](https://www.deep-ml.com/math-problems/90) | easy | 2026-12-22 | [solution](math/0090-odds-log-odds-and-reading-logistic-coefficients) |
+| [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-29 | [solution](math/0019-probability-fundamentals) |
 | [Coefficient Standard Errors, t-Statistics, and p-Values](https://www.deep-ml.com/math-problems/75) | medium | 2026-12-20 | [solution](math/0075-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Confidence Intervals vs Prediction Intervals](https://www.deep-ml.com/math-problems/77) | medium | 2026-12-21 | [solution](math/0077-confidence-intervals-vs-prediction-intervals) |
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-19 | [solution](math/0034-least-squares-and-the-normal-equations) |
