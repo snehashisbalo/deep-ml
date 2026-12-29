@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:58:02.821Z",
+  "generated_at": "2026-12-29T11:39:40.605Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -432,6 +432,17 @@
       "path": "math/0020-bayes-theorem",
       "first_solved_at": "2026-12-29T10:58:01.921Z",
       "last_pushed_at": "2026-12-29T10:58:01.921Z"
+    },
+    "math:356": {
+      "kind": "math",
+      "id": "356",
+      "title": "Monty Hall by Bayes' Rule: The Host's Likelihood Decides",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/356",
+      "path": "math/0356-monty-hall-by-bayes-rule-the-host-s-likelihood-decides",
+      "first_solved_at": "2026-12-29T11:39:39.534Z",
+      "last_pushed_at": "2026-12-29T11:39:39.534Z"
     }
   }
 }

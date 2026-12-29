@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**36** solved · 17 problems · 0 labs · 18 math · 1 intuition
+**37** solved · 17 problems · 0 labs · 19 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Interview Probability Puzzles: Unreliable Witnesses, Complements and Who Rolls First](https://www.deep-ml.com/math-problems/186) | medium | 2026-12-29 | [solution](math/0186-interview-probability-puzzles-unreliable-witnesses-complements-and-who-rolls-first) |
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-19 | [solution](math/0034-least-squares-and-the-normal-equations) |
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-12-22 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
+| [Monty Hall by Bayes' Rule: The Host's Likelihood Decides](https://www.deep-ml.com/math-problems/356) | medium | 2026-12-29 | [solution](math/0356-monty-hall-by-bayes-rule-the-host-s-likelihood-decides) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-22 | [solution](math/0002-multivariate-calculus) |
 | [Qualitative Predictors, Dummy Coding and Interactions](https://www.deep-ml.com/math-problems/105) | medium | 2026-12-22 | [solution](math/0105-qualitative-predictors-dummy-coding-and-interactions) |
 | [RSE, $R^2$, and the F-Statistic for Overall Significance](https://www.deep-ml.com/math-problems/76) | medium | 2026-12-20 | [solution](math/0076-rse-r-2-and-the-f-statistic-for-overall-significance) |
