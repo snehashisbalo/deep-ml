@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**31** solved · 17 problems · 0 labs · 13 math · 1 intuition
+**32** solved · 17 problems · 0 labs · 14 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-22 | [solution](math/0002-multivariate-calculus) |
 | [Qualitative Predictors, Dummy Coding and Interactions](https://www.deep-ml.com/math-problems/105) | medium | 2026-12-22 | [solution](math/0105-qualitative-predictors-dummy-coding-and-interactions) |
 | [RSE, $R^2$, and the F-Statistic for Overall Significance](https://www.deep-ml.com/math-problems/76) | medium | 2026-12-20 | [solution](math/0076-rse-r-2-and-the-f-statistic-for-overall-significance) |
+| [Probabilistic Models](https://www.deep-ml.com/math-problems/29) | hard | 2026-12-29 | [solution](math/0029-probabilistic-models) |
 
 ## Intuition
 
