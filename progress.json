@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:56:20.056Z",
+  "generated_at": "2026-12-29T10:58:02.821Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -421,6 +421,17 @@
       "path": "math/0186-interview-probability-puzzles-unreliable-witnesses-complements-and-who-rolls-first",
       "first_solved_at": "2026-12-29T10:56:19.211Z",
       "last_pushed_at": "2026-12-29T10:56:19.211Z"
+    },
+    "math:20": {
+      "kind": "math",
+      "id": "20",
+      "title": "Bayes' Theorem",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/20",
+      "path": "math/0020-bayes-theorem",
+      "first_solved_at": "2026-12-29T10:58:01.921Z",
+      "last_pushed_at": "2026-12-29T10:58:01.921Z"
     }
   }
 }
